@@ -1,0 +1,1 @@
+Welcome to the **The Wise Pause** wiki!
